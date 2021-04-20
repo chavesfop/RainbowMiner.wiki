@@ -1,6 +1,8 @@
 # Welcome to the @chavesfop #RainbowMiner wiki!
 
 ## Content
+ - What is RB?
+ - Install
  - Crash on FlexPool
  - MRR Questions
  - Console Display
